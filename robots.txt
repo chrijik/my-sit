@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /my-site/css/
+Disallow: /my-site/js/
+Disallow: /my-site/images/
+Allow: /my-site/
+
+Sitemap: https://chrijik.github.io/my-site/sitemap.xml

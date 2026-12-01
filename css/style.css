@@ -1,0 +1,26 @@
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 16px;
+    line-height: 1.5;
+    color: #222;
+}
+nav a {
+    margin-right: 16px;
+    color: #1a5fb4;
+    text-decoration: none;
+}
+nav a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+footer {
+    margin-top: 32px;
+    border-top: 1px solid #ccc;
+    font-size: 0.9em;
+}
